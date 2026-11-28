@@ -1,7 +1,7 @@
 ---
 name: aht
 description: Driver for AHT10/AHT15/AHT20 temperature and humidity sensor
-version: 1.1.0
+version: 1.1.1
 groups:
   - temperature
   - humidity
@@ -10,7 +10,6 @@ code_owners:
 depends:
   - i2cdev
   - log
-  - esp_idf_lib_helpers
 thread_safe: yes
 license: BSD-3-Clause
 copyrights:
