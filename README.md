@@ -114,6 +114,17 @@ A measurement blocks the calling task for about 80 ms. If that is too long, run 
 - Only the two addresses above are accepted; a module with a different address wiring is not supported.
 - The sensor has no unique ID, so nothing identifies it on the bus except the address.
 
+## Support
+
+For questions and discussions about the component, please use
+[Discussions](https://github.com/esp-idf-lib/core/discussions)
+at [esp-idf-lib/core](https://github.com/esp-idf-lib/core).
+
+## Contributing
+
+Please read [CONTRIBUTING.md](https://github.com/esp-idf-lib/core/blob/main/CONTRIBUTING.md)
+at [esp-idf-lib/core](https://github.com/esp-idf-lib/core).
+
 ## License
 
 BSD-3-Clause, see `LICENSE`.
